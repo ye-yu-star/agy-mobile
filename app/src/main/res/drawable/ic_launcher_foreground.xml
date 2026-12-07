@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Monochrome notification small icon retained for AgyForegroundService.setSmallIcon(R.drawable.ic_launcher_foreground); launcher adaptive icon foreground uses @mipmap/ic_launcher_foreground. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M12,4.2L17.4,17.2H14.8L13.6,14.1H10.4L9.2,17.2H6.6L12,4.2ZM12,8.1L11.0,11.7H13.0L12,8.1Z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M3.6,15.6C5.6,18.2 9.4,19.4 13.6,18.6C17.4,17.9 20.1,15.4 20.6,12.8"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeLineCap="round" />
+</vector>
